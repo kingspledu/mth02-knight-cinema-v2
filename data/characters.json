@@ -1,0 +1,67 @@
+{
+  "book": "MTH #2: The Knight at Dawn",
+  "characters": [
+    {
+      "id": "c01_jack",
+      "name": "Jack (잭)",
+      "role": "8세 주인공 · 안경 · 새벽 스웨트셔츠 · 손전등",
+      "height_cm": 128,
+      "wardrobe_note": "Ch.1 잠옷 → 새벽 외출복(버건디 스웨트셔츠+청바지+운동화+갈색 백팩+은색 손전등) → Ch.8~10 해자 젖은 복장",
+      "image": "assets/characters/c01_jack.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Character turnaround reference sheet of Jack, an 8-year-old American boy with messy dark-brown hair, curious hazel eyes behind round tortoiseshell glasses, wearing a warm burgundy-red cotton crewneck sweatshirt, dark-blue jeans, sneakers, worn brown leather backpack, and holding a small silver metal flashlight. Front view, 3/4 view, side profile, and close-up face portrait. Pure neutral light-grey studio backdrop."
+    },
+    {
+      "id": "c02_annie",
+      "name": "Annie (애니)",
+      "role": "7세 여동생 · 양갈래 · 새벽 스웨트셔츠 · 손전등",
+      "height_cm": 120,
+      "wardrobe_note": "포레스트 틸 스웨트셔츠 + 청바지 + 운동화 + 허리 벨트에 건 은색 손전등 → Ch.8~10 해자 젖은 복장",
+      "image": "assets/characters/c02_annie.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Character turnaround reference sheet of Annie, a 7-year-old American girl with bright blonde hair tied in twin pigtails, bold adventurous smile, wearing a warm forest-teal cotton crewneck sweatshirt, dark-blue jeans, comfortable sneakers, and a shiny silver metal flashlight clipped to her belt. Front view, 3/4 view, side profile, and close-up face portrait. Pure neutral light-grey studio backdrop."
+    },
+    {
+      "id": "c03_black_knight",
+      "name": "The Mysterious Knight & Black Warhorse (검은 말의 기사)",
+      "role": "달빛 속 성 밖으로 잭과 애니를 구출하는 신비로운 중세 기사",
+      "height_cm": 188,
+      "wardrobe_note": "14세기 중세 판금 갑옷, 얼굴을 완전히 가린 닫힌 강철 바이저 투구, 거대한 검은 군마",
+      "image": "assets/characters/c03_black_knight.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Historical 14th-century medieval live-action cinema reference sheet of a noble silent armored knight in gleaming dark-burnished full steel plate armor with a closed pointed bascinet helmet visor completely hiding his face, dark wool surcoat, broadsword at waist, shown both standing (front & side profile) AND mounted majestically atop a massive glossy black medieval warhorse with dark leather tack. Neutral studio backdrop."
+    },
+    {
+      "id": "c04_castle_guards",
+      "name": "Medieval Castle Guards (중세 성 경비병 3인)",
+      "role": "Ch.5~6 무기고·지하 감옥의 중세 경비병",
+      "height_cm": 178,
+      "wardrobe_note": "14세기 사슬 갑옷(체인메일), 철제 케틀 헬멧, 거친 양모 튜닉, 창·횃불",
+      "image": "assets/characters/c04_castle_guards.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Historical 14th-century English medieval live-action cinema costume reference sheet of three burly castle guards wearing authentic riveted chainmail hauberks under rough dark-wool surcoats, iron kettle helmets, heavy leather belts, worn boots, holding wooden-shafted iron spears and flickering torches. Front, 3/4 view, and intense close-up portrait. Neutral studio backdrop."
+    },
+    {
+      "id": "c05_castle_feast_cast",
+      "name": "Medieval Pie Servant & Feast Nobles (파이 하인 · 연회 귀족)",
+      "role": "Ch.4 대연회장과 부엌 통로의 중세 인물들",
+      "height_cm": 172,
+      "wardrobe_note": "중세 아마포 앞치마·모자·거대한 파이 쟁반 하인, 14세기 벨벳·양모 연회 귀족 복식",
+      "image": "assets/characters/c05_castle_feast_cast.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Historical 14th-century medieval English castle cast reference sheet: Left panels: medieval kitchen servant in rough linen tunic and apron balancing a huge wooden tray piled high with golden-crusted meat pies; Right panels: authentic medieval nobleman and noblewoman in richly woven wool tunics, velvet cloak, and linen headdress for a castle banquet hall. Neutral studio backdrop."
+    },
+    {
+      "id": "c06_moat_creatures",
+      "name": "Moat Crocodile, Castle Hawk & Hounds (해자 악어 · 매 · 사냥개)",
+      "role": "Ch.3·Ch.8 중세 성 매 사육장·연회장 사냥개·해자 속 미지의 생물",
+      "height_cm": 60,
+      "wardrobe_note": "어두운 해자 물속 악어 눈·등줄기, 중세 가죽 두건 매, 연회장 대형 사냥개",
+      "image": "assets/characters/c06_moat_creatures.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Live-action cinema wildlife reference sheet (3 panels on left 84%): Top-Left: Dark scaly crocodile eyes and ridged snout silently breaking the surface of misty black moat water at night; Top-Right: Regal medieval peregrine falcon/hawk perched on a wooden falconry stand inside a stone hawk house; Bottom: Large shaggy medieval Irish wolfhound resting on stone castle flagstones. Neutral natural lighting."
+    }
+  ],
+  "lineups": [
+    {
+      "id": "lineup_mth02_cast",
+      "name": "MTH 02 전 등장인물 상대 신장 비교 라인업 (cm)",
+      "image": "assets/lineups/lineup_mth02_cast.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Full-body side-by-side live-action cast height comparison lineup standing straight on a neutral light-grey studio floor from tallest on left to shortest on right: (1) Armored Medieval Knight (188cm in full gleaming dark steel plate armor with closed visor hiding face), (2) Medieval Castle Guard (178cm in chainmail hauberk, iron kettle helmet, wool surcoat, holding spear), (3) Medieval Kitchen Servant (172cm in rough linen tunic and apron), (4) Jack (128cm 8-year-old boy with round glasses, burgundy sweatshirt, dark jeans, sneakers, brown backpack), (5) Annie (120cm 7-year-old girl with blonde twin pigtails, forest-teal sweatshirt, jeans, sneakers, silver flashlight on belt). Accurate real-world human scale."
+    }
+  ]
+}

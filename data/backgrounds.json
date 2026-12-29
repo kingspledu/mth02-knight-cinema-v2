@@ -1,0 +1,54 @@
+{
+  "book": "MTH #2: The Knight at Dawn",
+  "backgrounds": [
+    {
+      "id": "bg01_dawn_bedroom_woods",
+      "name": "새벽 프로그 크릭 침실 · 어두운 숲 · 나무집 내부",
+      "role": "Ch.1 · Ch.2 · Ch.10 (새벽 침실 · 손전등 숲 · 바닥 해치 나무집)",
+      "image": "assets/backgrounds/bg01_dawn_bedroom_woods.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel environment reference sheet (2x2 grid on left 84%): Top-Left: Dim pre-dawn suburban boy's bedroom lit by a warm bedside lamp showing a gold 'M' medallion and blue leather bookmark on the desk; Top-Right: Pitch-dark pre-dawn Frog Creek oak woods pierced by a bright narrow silver flashlight beam illuminating wet tree trunks; Bottom-Left: Tallest ancient oak tree at breaking blue dawn with the rustic wooden Magic Tree House perched high and rope ladder hanging strictly from its underside floor opening; Bottom-Right: Rustic wooden Magic Tree House interior with ONE open square side window, ONE square wooden FLOOR OPENING (trapdoor) for the rope ladder, and castle book with blue leather bookmark. EMPTY of people."
+    },
+    {
+      "id": "bg02_castle_fog_bridge",
+      "name": "안개 속 14세기 중세 성 · 도개교 · 해자 · 풍차",
+      "role": "Ch.2 · Ch.3 · Ch.4 (안개 낀 중세 성 외관 · 도개교)",
+      "image": "assets/backgrounds/bg02_castle_fog_bridge.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical 14th-century medieval castle exterior reference sheet (2x2 grid on left 84%): Top-Left: Towering grey-stone medieval castle with crenellated battlements and flickering torchlit watchtowers looming dramatically out of thick silver night fog; Top-Right: Heavy timber-and-iron drawbridge spanning across a dark misty water-filled castle moat toward the torchlit stone gatehouse; Bottom-Left: Fog-shrouded stone hawk house and wooden medieval windmill on a grassy hill beside the castle; Bottom-Right: Torchlit cobbled medieval castle courtyard gateway under swirling blue-grey night mist. EMPTY of people."
+    },
+    {
+      "id": "bg03_great_hall_feast",
+      "name": "성 대연회장 (Great Hall) & 횃불 복도",
+      "role": "Ch.4 · Ch.5 (거대한 중세 연회장 · 횃불 · 깃발)",
+      "image": "assets/backgrounds/bg03_great_hall_feast.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical 14th-century medieval castle Great Hall interior reference sheet (2x2 grid on left 84%): Top-Left: Cavernous timber-beamed stone Great Hall lit by roaring hearth fires and dozens of iron wall torches, colorful heraldic tapestries hanging from stone walls; Top-Right: Long heavy oak banquet tables laden with pewter trenchers, goblets, roasted feasts, and meat pies; Bottom-Left: Shadowed arched stone corridor just outside the Great Hall lit by flickering resin torches; Bottom-Right: Close architectural detail of ancient stone archways, iron torch sconces, and rush-strewn flagstone floor. EMPTY of people."
+    },
+    {
+      "id": "bg04_armory_room",
+      "name": "어둡고 차가운 중세 무기고 (Armory)",
+      "role": "Ch.5 (갑옷 · 투구 · 검 · 방패 창고)",
+      "image": "assets/backgrounds/bg04_armory_room.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical 14th-century medieval castle Armory interior reference sheet (2x2 grid on left 84%): Top-Left: Dark cold stone castle armory room illuminated by a single narrow flashlight beam revealing tall wooden racks of steel plate armor and shields; Top-Right: Heavy wooden shelf lined with weighty 14th-century steel bascinet helmets with hinged visors; Bottom-Left: Racks of medieval broadswords, iron halberds, crossbows, and chainmail shirts against rough limestone walls; Bottom-Right: Heavy iron-banded wooden armory door with shadowy corridor beyond. EMPTY of people."
+    },
+    {
+      "id": "bg05_dungeon_storeroom",
+      "name": "습기 찬 지하 감옥 & 비밀 문 저장실 (Dungeon / Storeroom)",
+      "role": "Ch.6 · Ch.7 (물방울 떨어지는 감옥 · 바닥 비밀 트랩도어)",
+      "image": "assets/backgrounds/bg05_dungeon_storeroom.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical medieval castle dungeon & storeroom reference sheet (2x2 grid on left 84%): Top-Left: Cold clammy stone subterranean dungeon chamber with water dripping from damp stone ceiling into dark floor puddles; Top-Right: Heavy iron-studded oak dungeon door with rusted iron bars and torchlit corridor outside; Bottom-Left: Dusty stone medieval storeroom stacked with wooden wine barrels, grain sacks, and crates lit by a single flashlight beam; Bottom-Right: Close-up of a hidden wooden trapdoor with a heavy rusted iron ring set flush into the dark stone floor. EMPTY of people."
+    },
+    {
+      "id": "bg06_secret_passage_moat",
+      "name": "비밀 지하 통로 & 해자 위 절벽 (Secret Passage & Precipice)",
+      "role": "Ch.7 · Ch.8 (좁은 돌 터널 · 작은 사다리 · 검은 해자 절벽)",
+      "image": "assets/backgrounds/bg06_secret_passage_moat.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel medieval secret passage & moat precipice reference sheet (2x2 grid on left 84%): Top-Left: Steep small wooden ladder descending through an open square stone trapdoor into a dark narrow secret passage; Top-Right: Claustrophobic rough-hewn damp stone secret tunnel barely wide enough for two children, lit only by a narrow silver flashlight beam; Bottom-Left: Narrow arched stone exit opening onto a sheer rocky precipice jutting directly above pitch-black misty castle moat water; Bottom-Right: Low waterline view of dark swirling black castle moat water reflecting silver moonlight against mossy castle foundations. EMPTY of people."
+    },
+    {
+      "id": "bg07_moonlit_moat_hill",
+      "name": "보름달 뜬 해자 둑길 & 안개 속 언덕 성",
+      "role": "Ch.8 · Ch.9 (보름달 · 안개 낀 해자 둑 · 언덕 위 성 · 참나무 숲)",
+      "image": "assets/backgrounds/bg07_moonlit_moat_hill.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel dramatic moonlit medieval countryside reference sheet (2x2 grid on left 84%): Top-Left: Full silver moon breaking through swirling black night clouds casting a bright silver pool of light across wet grass along the dark castle moat embankment; Top-Right: Towering medieval stone castle silhouetted dramatically on a mist-wrapped hill under the full moon; Bottom-Left: Misty dark medieval oak grove edge with the rustic wooden Magic Tree House hidden high in the moonlit branches (rope ladder from underside floor opening); Bottom-Right: Thick swirling black night mist swallowing the grassy hillside as clouds cover the moon. EMPTY of people."
+    }
+  ]
+}
